@@ -104,3 +104,11 @@ webcolors==25.10.0
 webencodings==0.6.1
 websocket-client==1.9.0
 widgetsnbextension==4.0.16
+streamlit==1.62.0
+plotly==6.9.0
+scikit-learn==1.9.0
+fastapi==0.141.1
+joblib==1.5.3
+vaderSentiment==3.3.2
+pydantic==2.13.4
+uvicorn==0.52.4
